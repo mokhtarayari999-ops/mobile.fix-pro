@@ -14,7 +14,6 @@ jobs:
         with: { distribution: 'temurin', java-version: '17' }
       - run: |
           npm install
-          npx cap init "MobileFix Pro" "com.mobilefix.pro" --web-dir www
           npx cap add android
           cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
